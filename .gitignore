@@ -1,0 +1,14 @@
+# build
+/dist
+*.zip
+
+# terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# editor/OS
+.DS_Store
+.idea/
+.vscode/
